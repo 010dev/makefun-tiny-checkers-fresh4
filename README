@@ -1,0 +1,4 @@
+Fresh4 Checkers
+===============
+
+Final-round variant based directly on Fresh2. The only engine change is an earlier late-move-reduction threshold: zero-based move index >= 2 instead of >= 4, with all existing reduction guards retained. The fixed cumulative per-move budget remains 20,000 nodes. Deterministic bitboard PVS, aspiration windows, transposition table, forced-capture quiescence and tapered evaluation. Python standard library only; main.py contains the complete lzma/base85-packed engine. MIT licensed.
